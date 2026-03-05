@@ -1,0 +1,18 @@
+<resources>
+    <string name="app_name">Password Generator</string>
+    <string name="title_secure_password_generator">Secure Password Generator</string>
+    <string name="label_password_length">Password Length: %1$d</string>
+    <string name="option_uppercase">Include Uppercase (A-Z)</string>
+    <string name="option_lowercase">Include Lowercase (a-z)</string>
+    <string name="option_numbers">Include Numbers (0-9)</string>
+    <string name="option_symbols">Include Symbols (!@#$%^&amp;*)</string>
+    <string name="btn_generate">Generate Password</string>
+    <string name="btn_copy">Copy to Clipboard</string>
+    <string name="msg_copied">Password copied to clipboard!</string>
+    <string name="msg_select_option">Please select at least one option</string>
+
+    <!-- Password Strength -->
+    <string name="strength_weak">Weak</string>
+    <string name="strength_medium">Medium</string>
+    <string name="strength_strong">Strong</string>
+</resources>
